@@ -1,0 +1,4 @@
+{
+    "git.showPushSuccessNotification": true,
+    "github.copilot.chat.languageContext.typescript.includeDocumentation": true
+}
